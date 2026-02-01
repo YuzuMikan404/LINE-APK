@@ -1,0 +1,2 @@
+# LINE-APK
+LINEのAPK置き場
